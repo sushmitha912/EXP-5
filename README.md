@@ -61,13 +61,13 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-<img width="1599" height="899" alt="WhatsApp Image 2026-12-04 at 10 22 28 PM" src="https://github.com/user-attachments/assets/c05d9caa-27d6-40e4-ba5b-56973d049340" />
+<img width="600" height="400" alt="WhatsApp Image 2026-12-04 at 10 22 28 PM" src="https://github.com/user-attachments/assets/c05d9caa-27d6-40e4-ba5b-56973d049340" />
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-<img width="1599" height="899" alt="WhatsApp Image 2026-12-04 at 10 20 10 PM" src="https://github.com/user-attachments/assets/f4c2840e-8f60-4f18-8af6-db58b90f8e23" />
+<img width="600" height="400" alt="WhatsApp Image 2026-12-04 at 10 20 10 PM" src="https://github.com/user-attachments/assets/f4c2840e-8f60-4f18-8af6-db58b90f8e23" />
 
 
 **Figure 2:** Zener voltage regulator – load regulation
@@ -78,13 +78,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-<img width="1600" height="993" alt="WhatsApp Image 2026-12-04 at 8 45 18 PM" src="https://github.com/user-attachments/assets/0920d92f-c0cd-465c-871c-4e26587526f4" />
+<img width="600" height="400" alt="WhatsApp Image 2026-12-04 at 8 45 18 PM" src="https://github.com/user-attachments/assets/0920d92f-c0cd-465c-871c-4e26587526f4" />
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-<img width="1600" height="950" alt="WhatsApp Image 2026-12-04 at 8 48 00 PM" src="https://github.com/user-attachments/assets/ac537025-ed47-4308-a45d-fbafae248ebc" />
+<img width="600" height="400" alt="WhatsApp Image 2026-12-04 at 8 48 00 PM" src="https://github.com/user-attachments/assets/ac537025-ed47-4308-a45d-fbafae248ebc" />
 
 
 **Figure 4:** Proteus simulation – load regulation
@@ -129,14 +129,14 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-<img width="1599" height="728" alt="WhatsApp Image 2026-12-04 at 10 25 20 PM" src="https://github.com/user-attachments/assets/2900d971-0085-48a1-8a47-7979177c0d72" />
+<img width="600" height="400" alt="WhatsApp Image 2026-12-04 at 10 25 20 PM" src="https://github.com/user-attachments/assets/2900d971-0085-48a1-8a47-7979177c0d72" />
 
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-<img width="1600" height="581" alt="WhatsApp Image 2026-12-04 at 10 25 56 PM" src="https://github.com/user-attachments/assets/e4c17970-74da-4c9c-b39f-c13a8924f840" />
+<img width="600" height="400" alt="WhatsApp Image 2026-12-04 at 10 25 56 PM" src="https://github.com/user-attachments/assets/e4c17970-74da-4c9c-b39f-c13a8924f840" />
 
 
 **Figure 6:** Load regulation characteristics
